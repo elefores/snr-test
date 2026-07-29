@@ -1,2 +1,2 @@
-// SonarQube should report S1481: remove this unused local variable.
-const unused = 42;
+// SonarQube should report S7065 because the marker below has no description.
+// FIXME
